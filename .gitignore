@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.token
+secrets/
+private/
+work/
+assets/private/
+exports/
+logs/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
